@@ -1,4 +1,4 @@
-# TechSolutions - Pratica integradora DevOps
+# ReservaLab - Pratica integradora DevOps
 
 Integrantes: Maria Heloysa Cunha e Rinaldo Pereira
 
